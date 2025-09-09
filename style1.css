@@ -1,0 +1,24 @@
+* {
+	box-sizing: border-box;
+}
+#c {
+	color: rgb(235, 142, 195);
+}
+#rachel {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+img {
+	height: 400px;
+}
+table {
+	border-collapse: collapse;
+	width: 60%;
+}
+th,
+td {
+	border: 1px solid black;
+	padding: 10px;
+	text-align: center;
+}

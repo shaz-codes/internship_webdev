@@ -1,0 +1,137 @@
+* {
+	box-sizing: border-box;
+}
+body {
+	margin: 0;
+	height: 100vh;
+	width: 100%;
+	background-color: rgb(244, 236, 226);
+}
+p {
+	color: rgb(135, 72, 72);
+	text-align: center;
+}
+h3 {
+	border: 6px solid pink;
+	background-color: rgb(245, 241, 119);
+	border-radius: 5px;
+}
+h3:hover {
+	scale: 1.1;
+}
+img {
+	height: 200px;
+	border-radius: 10px;
+}
+#rachel {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: rgba(0, 0, 0, 0.816);
+	border: 10px solid black;
+	transition: 2s ease-in;
+}
+#rachel:hover {
+	background-color: antiquewhite;
+}
+#paral {
+	text-align: left;
+	color: black;
+	border: 3px solid rgb(57, 138, 244);
+	border-radius: 10px;
+}
+.c1 {
+	color: rgb(190, 7, 7);
+	border: 3px solid black;
+	background-color: rgb(155, 184, 238);
+	border-radius: 10px;
+}
+.c1:hover {
+	color: black;
+}
+.c2 {
+	background-color: rgb(230, 135, 154);
+	font-style: italic;
+	border-radius: 10px;
+}
+.c2:hover {
+	color: bisque;
+}
+table {
+	border-collapse: collapse;
+	width: 60%;
+}
+th,
+td {
+	border: 1px solid black;
+	padding: 10px;
+	text-align: center;
+}
+th {
+	color: black;
+	background-color: darksalmon;
+}
+.box {
+	padding: 5px;
+	border: 10px solid green;
+	height: 100px;
+	width: 100px;
+	color: rgb(255, 140, 0);
+}
+#a {
+	border: 3px solid black;
+}
+#b {
+	border: 3px groove red;
+}
+#c {
+	border: 3px dotted rgb(121, 235, 113);
+}
+#d {
+	border: 3px dashed rgb(111, 148, 212);
+}
+#e {
+	border: 3px ridge rgb(246, 167, 167);
+}
+#f {
+	border: 3px outset rgb(232, 99, 166);
+}
+#d {
+	background-color: bisque;
+	border: 3px solid black;
+	margin-top: 100px;
+	margin-bottom: 150px;
+	margin-right: 100px;
+	margin-left: 80px;
+	padding-top: 100px;
+	padding-bottom: 150px;
+	padding-right: 100px;
+	padding-left: 80px;
+}
+@keyframes myAnimation {
+	0% {
+		transform: scale(1);
+		background-color: brown;
+	}
+	50% {
+		transform: scale(2);
+		background-color: rgb(57, 95, 217);
+	}
+	100% {
+		transform: scale(1);
+		background-color: rgb(198, 100, 173);
+	}
+}
+#ae {
+	margin: auto;
+	width: 100px;
+	height: 100px;
+	background-color: beige;
+	animation: myAnimation 2s ease-in-out infinite;
+}
+
+.div1 {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
